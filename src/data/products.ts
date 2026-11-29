@@ -15,6 +15,7 @@ export const products: Product[] = [
     name: "iPhone 16e",
     category: "Смартфони",
     price: 29999,
+    previousPrice: 32999,
     description: "Швидкий смартфон із яскравим дисплеєм і камерою на щодень.",
     inStock: true,
     symbol: "📱",

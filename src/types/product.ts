@@ -5,6 +5,7 @@ export interface Product {
   name: string;
   category: ProductCategory;
   price: number;
+  previousPrice?: number;
   description: string;
   inStock: boolean;
   symbol: string;

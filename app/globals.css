@@ -66,6 +66,7 @@ button, input { font: inherit; }
 .product-visual::after { width: 154px; height: 154px; border-style: dashed; }
 .product-visual > span { position: relative; z-index: 1; display: grid; width: 100px; height: 100px; place-items: center; border-radius: 25px; background: #fff9; font-size: 48px; box-shadow: 0 12px 30px #29483618; transform: rotate(-7deg); }
 .product-visual small { position: absolute; right: 12px; bottom: 11px; color: #839084; font: 8px "DM Mono", monospace; letter-spacing: .12em; }
+.sale-badge { position: absolute; z-index: 2; top: 12px; left: 12px; padding: 6px 8px; border-radius: 4px; background: #e07050; color: white; font: 9px "DM Mono", monospace; letter-spacing: .08em; }
 .visual-2 { background: #e9e8f1; }.visual-3 { background: #e7edf2; }.visual-4 { background: #e9e4dc; }.visual-5 { background: #e1ece4; }.visual-6 { background: #e9e6df; }
 .product-info { padding: 16px 17px 15px; }
 .product-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
@@ -78,6 +79,10 @@ button, input { font: inherit; }
 .product-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; padding-top: 12px; border-top: 1px solid #edf0ed; }
 .product-bottom > strong { font-size: 18px; letter-spacing: -.04em; }
 .product-bottom > strong small { color: #76827c; font-size: 11px; }
+.price-group { display: flex; align-items: baseline; gap: 8px; }
+.price-group strong { color: #bd5b43; font-size: 18px; letter-spacing: -.04em; }
+.price-group strong small { font-size: 11px; }
+.price-group del { color: #99a39c; font-size: 10px; }
 .card-action { display: grid; width: 31px; height: 31px; place-items: center; border: 0; border-radius: 50%; background: #eff3e9; color: #304c3f; font-size: 16px; transition: .16s; }
 .card-action:hover { background: var(--green); transform: rotate(45deg); }
 .no-results { grid-column: 1 / -1; padding: 58px 20px; border: 1px dashed #cfd8cf; border-radius: 9px; text-align: center; }
