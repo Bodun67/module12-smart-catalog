@@ -1,0 +1,58 @@
+import type { Product } from "../types/product";
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "MacBook Air 13",
+    category: "Ноутбуки",
+    price: 42999,
+    description: "Легкий ноутбук для навчання, роботи та творчих проєктів.",
+    inStock: true,
+    symbol: "💻",
+  },
+  {
+    id: 2,
+    name: "iPhone 16e",
+    category: "Смартфони",
+    price: 29999,
+    description: "Швидкий смартфон із яскравим дисплеєм і камерою на щодень.",
+    inStock: true,
+    symbol: "📱",
+  },
+  {
+    id: 3,
+    name: "iPad Air 11",
+    category: "Планшети",
+    price: 31999,
+    description: "Універсальний планшет для нотаток, малювання та відео.",
+    inStock: true,
+    symbol: "▣",
+  },
+  {
+    id: 4,
+    name: "Sony WH-1000XM5",
+    category: "Аудіо",
+    price: 13499,
+    description: "Комфортні навушники з активним шумозаглушенням.",
+    inStock: true,
+    symbol: "🎧",
+  },
+  {
+    id: 5,
+    name: "Logitech MX Master 3S",
+    category: "Аксесуари",
+    price: 4299,
+    description: "Точна бездротова миша для тривалої продуктивної роботи.",
+    inStock: true,
+    symbol: "🖱️",
+  },
+  {
+    id: 6,
+    name: "Samsung 990 EVO SSD",
+    category: "Аксесуари",
+    price: 3799,
+    description: "Компактний SSD для швидкого зберігання файлів і проєктів.",
+    inStock: false,
+    symbol: "▤",
+  },
+];
