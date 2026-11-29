@@ -10,15 +10,24 @@ const categories = ["Усі товари", "Ноутбуки", "Смартфон
 export default function HomePage() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<(typeof categories)[number]>("Усі товари");
+  const [sortOrder, setSortOrder] = useState<"default" | "ascending" | "descending">("default");
 
   const visibleProducts = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase("uk-UA");
-    return products.filter((product) => {
+    const filteredProducts = products.filter((product) => {
       const matchesName = product.name.toLocaleLowerCase("uk-UA").includes(normalizedQuery);
       const matchesCategory = category === "Усі товари" || product.category === (category as ProductCategory);
       return matchesName && matchesCategory;
     });
-  }, [query, category]);
+
+    if (sortOrder === "ascending") {
+      return [...filteredProducts].sort((first, second) => first.price - second.price);
+    }
+    if (sortOrder === "descending") {
+      return [...filteredProducts].sort((first, second) => second.price - first.price);
+    }
+    return filteredProducts;
+  }, [query, category, sortOrder]);
 
   return (
     <main className="site-shell">
@@ -80,6 +89,19 @@ export default function HomePage() {
               </button>
             ))}
           </div>
+          <label className="sort-control">
+            <span>Сортування</span>
+            <select
+              className="sort-select"
+              value={sortOrder}
+              onChange={(event) => setSortOrder(event.target.value as typeof sortOrder)}
+              aria-label="Сортувати товари за ціною"
+            >
+              <option value="default">Спочатку рекомендовані</option>
+              <option value="ascending">Від дешевих до дорогих</option>
+              <option value="descending">Від дорогих до дешевих</option>
+            </select>
+          </label>
         </div>
 
         <div className="product-grid">
