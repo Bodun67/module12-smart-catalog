@@ -104,6 +104,9 @@ export default function HomePage() {
           </label>
         </div>
 
+        <p className="results-count">
+          Знайдено <strong>{visibleProducts.length}</strong> з {products.length} товарів
+        </p>
         <div className="product-grid">
           {visibleProducts.length > 0 ? visibleProducts.map((product) => (
             <ProductCard product={product} key={product.id} />
