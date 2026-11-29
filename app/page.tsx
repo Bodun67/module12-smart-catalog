@@ -45,7 +45,10 @@ export default function HomePage() {
           <span>smart<span>catalog</span></span>
         </a>
         <span className="header-note"><i /> ВИБРАНА ТЕХНІКА · 2026</span>
-        <a className="header-link" href="#catalog">Каталог <span>↘</span></a>
+        <nav className="header-nav" aria-label="Головна навігація">
+          <a className="header-link" href="#catalog">Каталог <span>↘</span></a>
+          <a className="header-link" href="/about">Про магазин <span>↗</span></a>
+        </nav>
       </header>
 
       <section className="hero">
@@ -133,6 +136,7 @@ export default function HomePage() {
 
       <footer className="site-footer">
         <a className="brand footer-brand" href="#"><span className="brand-symbol">S</span><span>smart<span>catalog</span></span></a>
+        <a href="/about">Про магазин ↗</a>
         <span>Навчальний проєкт · Next.js + TypeScript</span>
         <span>© 2026</span>
       </footer>
