@@ -29,6 +29,14 @@ export default function HomePage() {
     return filteredProducts;
   }, [query, category, sortOrder]);
 
+  const hasActiveFilters = query.trim() !== "" || category !== "Усі товари" || sortOrder !== "default";
+
+  function resetFilters() {
+    setQuery("");
+    setCategory("Усі товари");
+    setSortOrder("default");
+  }
+
   return (
     <main className="site-shell">
       <header className="site-header">
@@ -102,6 +110,9 @@ export default function HomePage() {
               <option value="descending">Від дорогих до дешевих</option>
             </select>
           </label>
+          <button className="reset-button" type="button" onClick={resetFilters} disabled={!hasActiveFilters}>
+            Скинути фільтри <span aria-hidden="true">↺</span>
+          </button>
         </div>
 
         <p className="results-count">

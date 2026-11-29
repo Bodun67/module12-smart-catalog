@@ -56,6 +56,10 @@ button, input { font: inherit; }
 .category-button.selected { border-color: var(--deep-green); background: var(--deep-green); color: white; }
 .sort-control { display: flex; align-items: center; gap: 10px; color: #77837d; font: 10px "DM Mono", monospace; letter-spacing: .05em; }
 .sort-select { min-height: 34px; padding: 0 28px 0 11px; border: 1px solid var(--line); border-radius: 7px; background: white; color: var(--ink); font: 11px Manrope, sans-serif; }
+.reset-button { justify-self: start; min-height: 31px; padding: 0 10px; border: 1px solid transparent; border-radius: 7px; background: transparent; color: #7f8c83; font-size: 10px; }
+.reset-button:hover:not(:disabled) { border-color: #dce3d8; background: white; color: var(--deep-green); }
+.reset-button:disabled { cursor: default; opacity: .45; }
+.reset-button span { margin-left: 6px; font-size: 14px; }
 .results-count { margin: -7px 0 13px; color: #89958f; font: 10px "DM Mono", monospace; }
 .results-count strong { color: var(--deep-green); font-weight: 500; }
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
